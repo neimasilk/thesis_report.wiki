@@ -1,1 +1,1 @@
-Laporan thesis mukhlis menggunakan latex
+Laporan thesis mukhlis amien menggunakan latex
